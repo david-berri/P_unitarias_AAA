@@ -1,0 +1,10 @@
+# Gradle
+.gradle/
+build/
+
+# IntelliJ (por si acaso)
+.idea/
+*.iml
+
+# Logs
+*.log
